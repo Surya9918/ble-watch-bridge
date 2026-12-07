@@ -1,0 +1,373 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BFIL00000000000000000064 /* CoreBluetooth.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FREF00000000000000000064 /* CoreBluetooth.framework */; };
+		BFIL00000000000000000065 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FREF00000000000000000065 /* SwiftUI.framework */; };
+		BFIL00000000000000000002 /* iOSWatchBridgeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FREF00000000000000000002 /* iOSWatchBridgeApp.swift */; };
+		BFIL00000000000000000003 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FREF00000000000000000003 /* ContentView.swift */; };
+		BFIL00000000000000000004 /* ConnectionStatusCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = FREF00000000000000000004 /* ConnectionStatusCard.swift */; };
+		BFIL00000000000000000005 /* TelemetryDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FREF00000000000000000005 /* TelemetryDashboardView.swift */; };
+		BFIL00000000000000000006 /* LogsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FREF00000000000000000006 /* LogsView.swift */; };
+		BFIL00000000000000000007 /* SensorDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FREF00000000000000000007 /* SensorDataStore.swift */; };
+		BFIL00000000000000000008 /* PeripheralManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FREF00000000000000000008 /* PeripheralManager.swift */; };
+		BFIL00000000000000000009 /* CentralManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FREF00000000000000000009 /* CentralManager.swift */; };
+		BFIL0000000000000000000A /* BLEError.swift in Sources */ = {isa = PBXBuildFile; fileRef = FREF0000000000000000000A /* BLEError.swift */; };
+		BFIL0000000000000000000B /* BLEConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = FREF0000000000000000000B /* BLEConstants.swift */; };
+		BFIL0000000000000000000C /* SensorTelemetry.swift in Sources */ = {isa = PBXBuildFile; fileRef = FREF0000000000000000000C /* SensorTelemetry.swift */; };
+		BFIL0000000000000000000D /* Logger.swift in Sources */ = {isa = PBXBuildFile; fileRef = FREF0000000000000000000D /* Logger.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		FREF00000000000000000064 /* CoreBluetooth.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreBluetooth.framework; path = System/Library/Frameworks/CoreBluetooth.framework; sourceTree = SDKROOT; };
+		FREF00000000000000000065 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		PROD00000000000000000001 /* iOSWatchBridge.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iOSWatchBridge.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FREF00000000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FREF00000000000000000002 /* iOSWatchBridgeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/iOSWatchBridgeApp.swift; sourceTree = "<group>"; };
+		FREF00000000000000000003 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/ContentView.swift; sourceTree = "<group>"; };
+		FREF00000000000000000004 /* ConnectionStatusCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/Components/ConnectionStatusCard.swift; sourceTree = "<group>"; };
+		FREF00000000000000000005 /* TelemetryDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/Components/TelemetryDashboardView.swift; sourceTree = "<group>"; };
+		FREF00000000000000000006 /* LogsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/LogsView.swift; sourceTree = "<group>"; };
+		FREF00000000000000000007 /* SensorDataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/Sensor/SensorDataStore.swift; sourceTree = "<group>"; };
+		FREF00000000000000000008 /* PeripheralManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/BLE/PeripheralManager.swift; sourceTree = "<group>"; };
+		FREF00000000000000000009 /* CentralManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/BLE/CentralManager.swift; sourceTree = "<group>"; };
+		FREF0000000000000000000A /* BLEError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/BLE/BLEError.swift; sourceTree = "<group>"; };
+		FREF0000000000000000000B /* BLEConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/Constants/BLEConstants.swift; sourceTree = "<group>"; };
+		FREF0000000000000000000C /* SensorTelemetry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/SensorTelemetry.swift; sourceTree = "<group>"; };
+		FREF0000000000000000000D /* Logger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Utilities/Logger.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CFRM00000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BFIL00000000000000000064 /* CoreBluetooth.framework in Frameworks */,
+				BFIL00000000000000000065 /* SwiftUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		GMAI00000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				GAPP00000000000000000001 /* iOSWatchBridge */,
+				GFRM00000000000000000001 /* Frameworks */,
+				GPRD00000000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		GAPP00000000000000000001 /* iOSWatchBridge */ = {
+			isa = PBXGroup;
+			children = (
+				FREF00000000000000000001 /* Info.plist */,
+				FREF00000000000000000002 /* iOSWatchBridgeApp.swift */,
+				FREF00000000000000000003 /* ContentView.swift */,
+				FREF00000000000000000004 /* ConnectionStatusCard.swift */,
+				FREF00000000000000000005 /* TelemetryDashboardView.swift */,
+				FREF00000000000000000006 /* LogsView.swift */,
+				FREF00000000000000000007 /* SensorDataStore.swift */,
+				FREF00000000000000000008 /* PeripheralManager.swift */,
+				FREF00000000000000000009 /* CentralManager.swift */,
+				FREF0000000000000000000A /* BLEError.swift */,
+				FREF0000000000000000000B /* BLEConstants.swift */,
+				FREF0000000000000000000C /* SensorTelemetry.swift */,
+				FREF0000000000000000000D /* Logger.swift */,
+			);
+			path = iOSWatchBridge;
+			sourceTree = "<group>";
+		};
+		GFRM00000000000000000001 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				FREF00000000000000000064 /* CoreBluetooth.framework */,
+				FREF00000000000000000065 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		GPRD00000000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				PROD00000000000000000001 /* iOSWatchBridge.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		TARG00000000000000000001 /* iOSWatchBridge */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = LCFT00000000000000000001 /* Build configuration list for PBXNativeTarget "iOSWatchBridge" */;
+			buildPhases = (
+				CSRC00000000000000000001 /* Sources */,
+				CFRM00000000000000000001 /* Frameworks */,
+				CRES00000000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = iOSWatchBridge;
+			productName = iOSWatchBridge;
+			productReference = PROD00000000000000000001 /* iOSWatchBridge.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PROJ00000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					TARG00000000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = LCFP00000000000000000001 /* Build configuration list for PBXProject "iOSWatchBridge" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = GMAI00000000000000000001;
+			productRefGroup = GPRD00000000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				TARG00000000000000000001 /* iOSWatchBridge */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CRES00000000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CSRC00000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BFIL00000000000000000002 /* iOSWatchBridgeApp.swift in Sources */,
+				BFIL00000000000000000003 /* ContentView.swift in Sources */,
+				BFIL00000000000000000004 /* ConnectionStatusCard.swift in Sources */,
+				BFIL00000000000000000005 /* TelemetryDashboardView.swift in Sources */,
+				BFIL00000000000000000006 /* LogsView.swift in Sources */,
+				BFIL00000000000000000007 /* SensorDataStore.swift in Sources */,
+				BFIL00000000000000000008 /* PeripheralManager.swift in Sources */,
+				BFIL00000000000000000009 /* CentralManager.swift in Sources */,
+				BFIL0000000000000000000A /* BLEError.swift in Sources */,
+				BFIL0000000000000000000B /* BLEConstants.swift in Sources */,
+				BFIL0000000000000000000C /* SensorTelemetry.swift in Sources */,
+				BFIL0000000000000000000D /* Logger.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		CFGT00000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.iOSWatchBridge;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CFGT00000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.iOSWatchBridge;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CFGP00000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMPOUND_LITERAL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CFGP00000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMPOUND_LITERAL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		LCFT00000000000000000001 /* Build configuration list for PBXNativeTarget "iOSWatchBridge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CFGT00000000000000000001 /* Debug */,
+				CFGT00000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		LCFP00000000000000000001 /* Build configuration list for PBXProject "iOSWatchBridge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CFGP00000000000000000001 /* Debug */,
+				CFGP00000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = PROJ00000000000000000001 /* Project object */;
+}
